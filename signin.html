@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Sign In</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins',sans-serif;
+    }
+
+    body{
+      min-height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      background:linear-gradient(135deg,#0f172a,#1e293b);
+      overflow:hidden;
+    }
+
+    .signin-box{
+      width:400px;
+      background:rgba(255,255,255,0.08);
+      padding:40px;
+      border-radius:20px;
+      backdrop-filter:blur(15px);
+      box-shadow:0 10px 30px rgba(0,0,0,0.4);
+      text-align:center;
+      color:white;
+    }
+
+    .signin-box h2{
+      margin-bottom:10px;
+      font-size:35px;
+      color:#38bdf8;
+    }
+
+    .signin-box p{
+      margin-bottom:30px;
+      color:#cbd5e1;
+    }
+
+    .signin-box input{
+      width:100%;
+      padding:15px;
+      margin:12px 0;
+      border:none;
+      border-radius:12px;
+      background:#1e293b;
+      color:white;
+      font-size:16px;
+    }
+
+    .signin-box button{
+      width:100%;
+      padding:15px;
+      margin-top:15px;
+      border:none;
+      border-radius:12px;
+      background:#38bdf8;
+      color:#0f172a;
+      font-size:18px;
+      font-weight:600;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    .signin-box button:hover{
+      background:#0ea5e9;
+    }
+
+    .signin-box a{
+      display:block;
+      margin-top:20px;
+      color:#38bdf8;
+      text-decoration:none;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="signin-box">
+
+    <h2>Welcome Back</h2>
+
+    <p>Sign in to continue</p>
+
+    <input type="email" placeholder="Email Address">
+
+    <input type="password" placeholder="Password">
+
+    <button onclick="login()">
+      Sign In
+    </button>
+
+    <a href="index.html">
+      ← Back to Website
+    </a>
+
+  </div>
+
+  <script>
+
+    function login(){
+      alert("Login Successful!");
+    }
+
+  </script>
+
+</body>
+</html>
